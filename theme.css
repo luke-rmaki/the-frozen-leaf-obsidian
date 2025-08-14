@@ -1,34 +1,136 @@
 body {
-	--radius-s: 0px;
-	--radius-m: 0px;
-	--radius-l: 0px;
-	--input-radius: 0px;
-	--tab-radius-active: 0px;
-	--checkbox-radius: 0px;
-	--toggle-radius: 0px;
-	--toggle-thumb-radius: 0px;
+	--hue-gray: 84.58;
+	--hue-white: 145.56;
+	--hue-orangee: 69.06;
+	--gray: oklch(0.26 0.0039 var(--hue-gray));
+	--green: oklch(0.77 0.1143 118.79);
+	--orange: oklch(0.83 0.1321 69.06);
+	--red: oklch(0.68 0.2075 30.55);
+	--white: oklch(0.88 0.0018 var(--hue-white));
+	--white-muted: oklch(0.78 0.0018 var(--hue-white));
+
+
+	--radius-s: 5px;
+	--radius-m: 10px;
+	--radius-l: 15px;
+	--input-radius: 2px;
+	--tab-radius-active: 5px;
+	--checkbox-radius: 10px;
+	--toggle-radius: 10px;
+	--toggle-thumb-radius: 10px;
 	--slider-thumb-radius: 0px;
+
+	--icon-color: var(--orange);
+	--icon-color-hover: var(--red);
+	--icon-color-active: var(--red);
+	
+	--color-accent-1: oklch(0.80 0.1321 var(--hue-orange));
+	--toggle-thumb-color: var(--color-base-100);
+	
+	--tab-text-color-focused-active-current: var(--red);
+	--button-radius: var(--radius-m);
+	
 }
+.theme-dark {
+	--color-base-100: var(--gray);
+	--color-base-70: oklch(0.22 0.0039 var(--hue-gray));
+	--color-base-60: oklch(0.20 0.0039 var(--hue-gray));
+	--color-base-50: oklch(0.18 0.0039 var(--hue-gray));
+	--color-base-40: oklch(0.16 0.0039 var(--hue-gray));
+	--color-base-35: oklch(0.14 0.0039 var(--hue-gray));
+	--color-base-30: oklch(0.12 0.0039 var(--hue-gray));
+	--color-base-25: oklch(0.10 0.0039 var(--hue-gray));
+	--color-base-20: oklch(0.08 0.0039 var(--hue-gray));
+	--color-base-10: oklch(0.06 0.0039 var(--hue-gray));
+	--color-base-05: oklch(0.04 0.0039 var(--hue-gray));
+	--color-base-00: oklch(0.02 0.0039 var(--hue-gray));
+	
+	
+	--background-primary: var(--color-base-100);
+	--background-primary-alt: var(--color-base-60);
+	--background-secondary: var(--color-base-70);
+	--background-secondary-alt: var(--color-base-50);
+	--background-modifier-border: var(--color-base-100);
+	--interactive-normal: var(--orange);
+	
+	--h1-color: var(--orange);
+	--h2-color: var(--white);
+	--h2-style: italic;
+	--h3-color: var(--red);
+	--h4-color: var(--orange);
+	--h5-color: var(--white);
+	--h6-color: var(--red);
+	
+	--hr-color: var(--red);
+	--divider-color-hover: var(--red);
+	
+	--text-normal: var(--white);
+	--text-muted: var(--white-muted);
+	--text-accent: var(--orange);
+	--text-faint: var(--white-muted);
+	--text-highlight-bg: var(--orange);
+	--blockquote-border-color: var(--green);
+	
+	--caret-color: var(--orange);
+
+	--checkbox-color-hover: var(--red);
+	
+	--interactive-normal: var(--orange);
+	--interactive-hover: var(--red);
+	--interactive-accent: var(--orange);
+
+	--table-border-color: var(--white-muted);
+
+	--dropdown-background: var(--color-base-50);
+	--dropdown-background-hover: var(--color-base-05);
+	--background-modifier-form-field: var(--color-base-50);
+	
+}
+
+.cm-header-2 {
+	text-decoration:underline;
+	text-decoration-color:var(--green);
+}
+
+.cm-highlight {
+	color: var(--gray) !important;
+}
+
+select,
+.dropdown {
+	color: var(--color-base-00);
+}
+
+button {
+	--text-color: var(--color-base-00);
+}
+
+
 
 .workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
 	display: none;
-}
+}	
 
 svg * {
 	stroke-linecap: square;
 	stroke-linejoin: miter;
 	rx: 0;
 	ry: 0;
-}
+}	
 
 .menu {
 	padding: var(--size-2-1);
-}
+}	
 
 .menu-item {
 	padding: var(--size-4-1) var(--size-4-2);
-}
+}	
 
 .menu-separator {
 	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}	
+
+select,
+.dropdown {
+	color:var(--text-muted);
 }
