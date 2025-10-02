@@ -13,13 +13,13 @@ body {
 	--radius-s: 5px;
 	--radius-m: 10px;
 	--radius-l: 15px;
-	--input-radius: 2px;
+	--input-radius: 5px;
 	--tab-radius-active: 5px;
 	--checkbox-radius: 10px;
 	--toggle-radius: 10px;
 	--toggle-thumb-radius: 10px;
 	--slider-thumb-radius: 0px;
-
+	
 	--icon-color: var(--orange);
 	--icon-color-hover: var(--red);
 	--icon-color-active: var(--red);
@@ -29,7 +29,8 @@ body {
 	
 	--tab-text-color-focused-active-current: var(--red);
 	--button-radius: var(--radius-m);
-	
+	--clickable-icon-radius: var(--radius-s);
+	--slider-track-background: var(--color-base-20);
 }
 .theme-dark {
 	--color-base-100: var(--gray);
@@ -52,11 +53,12 @@ body {
 	--background-secondary-alt: var(--color-base-50);
 	--background-modifier-border: var(--color-base-100);
 	--interactive-normal: var(--orange);
+	--toggle-thumb-color: var(--color-base-100);
 	
 	--h1-color: var(--orange);
-	--h2-color: var(--white);
-	--h2-style: italic;
-	--h3-color: var(--red);
+	--h3-color: var(--white);
+	--h3-style: italic;
+	--h2-color: var(--red);
 	--h4-color: var(--orange);
 	--h5-color: var(--white);
 	--h6-color: var(--red);
@@ -81,13 +83,13 @@ body {
 
 	--table-border-color: var(--white-muted);
 
-	--dropdown-background: var(--color-base-50);
-	--dropdown-background-hover: var(--color-base-05);
-	--background-modifier-form-field: var(--color-base-50);
+	--dropdown-background: var(--color-base-70);
+	--dropdown-background-hover: var(--color-base-50);
+	--background-modifier-form-field: var(--color-base-70);
 	
 }
 
-.cm-header-2 {
+.cm-header-3 {
 	text-decoration:underline;
 	text-decoration-color:var(--green);
 }
@@ -105,6 +107,9 @@ button {
 	--text-color: var(--color-base-00);
 }
 
+.checkbox-container {
+	background-color: var(--color-base-50);
+}
 
 
 .workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
@@ -114,8 +119,8 @@ button {
 svg * {
 	stroke-linecap: square;
 	stroke-linejoin: miter;
-	rx: 0;
-	ry: 0;
+	rx: 4;
+	ry: 4;
 }	
 
 .menu {
