@@ -1,3 +1,3 @@
 # The Frozen Leaf
 
-A dark Obsidian Theme.
+A dark and light Obsidian Theme.
